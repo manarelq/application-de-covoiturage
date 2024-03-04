@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="propose.css">
+   
+</head>
+<body>
+ <header>
+    <div class="logo">
+      <img src="logopfe.png" alt="Logo">
+    </div>
+
+    <nav>
+          <div class="icons">
+              <ul>
+              <li class="icon"><a href=""><img src="accueil.png" alt="Accueil"> &nbsp;Accueil</a></span>
+              <li class="icon">&nbsp;</span> <!-- Espace -->
+              <li class="icon"><a href="#"><img src="chercher.png" alt="recherche">&nbsp;Rechercher un Trajet</a></span>
+              <li class="icon">&nbsp;</span> <!-- Espace -->
+              <li class="icon"><a href=""><img src="cloche.png" alt="notification"></a></span>
+              <li class="icon">&nbsp;</span> <!-- Espace -->
+              <li class="icon"><a href=""><img src="utilisateur.png" alt="Profile"></a></span>
+              </ul>
+          </div>
+
+    </nav>
+  </header>
+
+  <form class="searchForm" onsubmit="searchTrajet(event)">
+    <!-- existing form content -->
+</form>
+
+  <section>
+    <form class="searchForm">
+        
+    <div class="ecriture">
+      <label for="trajet"><h1>D’où partez-vous ?</h1></label>
+    </div>
+      <input type="text" id="trajet" name="trajet" required>
+
+      <button type="submit">Rechercher</button>
+    </form>
+    <div class="map-container" id="mapContainer" style="display:none;">
+      <div class="map" id="map">
+        <!-- La carte sera affichée ici -->
+      </div>
+
+      <div class="instructions">
+        <p>Où souhaitez-vous récupérer vos passagers ?</p>
+      </div>
+    </div>
+  </section>
+    <script src="scriptpropose.js" ></script>
+
+</body>
+</html>

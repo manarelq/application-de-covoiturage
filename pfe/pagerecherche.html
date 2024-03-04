@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page de Recherche - Covoiturage</title>
+    <link rel="stylesheet" href="recherche.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <img src="logopfe.png" alt="" class="logopfe">
+        <nav>
+            <div class="icons">
+                <ul>
+                <li class="icon"><a href=""><img src="accueil.png" alt="Accueil"> &nbsp;Accueil</a></span>
+                <li class="icon">&nbsp;</span> <!-- Espace -->
+                <li class="icon"><a href="#"><img src="ajouter.png" alt="ajouter">&nbsp;Proposer un Trajet</a></span>
+                <li class="icon">&nbsp;</span> <!-- Espace -->
+                <li class="icon"><a href=""><img src="cloche.png" alt="notification"></a></span>
+                <li class="icon">&nbsp;</span> <!-- Espace -->
+                <li class="icon"><a href=""><img src="utilisateur.png" alt="Profile"></a></span>
+                </ul>
+            </div>
+
+            </nav>
+
+    </div>
+</header>
+
+<main>
+    <div class="titre"><h2>Où voulez-vous aller ?</h2></div>
+    <div class="test">
+        <form>
+            <label for="departure">Départ </label>
+            <input type="text" id="departure" name="departure" required>
+
+            <label for="destination">Destination </label>
+            <input type="text" id="destination" name="destination" required>
+
+            <label for="date">Date </label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="passengers">Nombre de personnes </label>
+            <input type="number" id="passengers" name="passengers" required>
+
+            <button type="submit">Rechercher</button>
+        </form>
+    </div>
+    <div class="history">
+    <h2>Historique des Recherches</h2>
+<ul id="searchHistory"></ul>
+
+<div id="searchResults"></div>
+</div>
+
+<script src="script.js"></script>
+</main>
+
+</body>
+
+<footer>
+    <div class="footer-content">
+        <p>Langue | Confidentialité</p>
+        <p>Informations sur l'application</p>
+    </div>
+</footer>
+
+</body>
+</html>

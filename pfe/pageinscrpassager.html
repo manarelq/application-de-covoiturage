@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="staylepassager.css">
+    <title>Inscription - Covoiturage App</title>
+</head>
+<body>
+
+<div class="background"></div>
+    <div class="container">
+
+        <form action="process_inscription.php" method="post">
+            <h2>Inscription</h2>
+            
+            <label for="nom_complet">Nom Complet:</label>
+            <input type="text" id="nom_complet" name="nom_complet" placeholder="Entrez votre nom complet" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="pipgo@gmail.com" required>
+
+            <label for="numero_tel">Numéro de Téléphone:</label>
+            <input type="tel" id="numero_tel" name="numero_tel" placeholder="Entrez votre numéro" required>
+
+            <label for="date_naissance">Date de Naissance:</label>
+            <input type="date" id="date_naissance" name="date_naissance" required>
+
+            <label for="mot_de_passe">Mot de Passe:</label>
+            <input type="password" id="mot_de_passe" name="mot_de_passe" placeholder="Entrez votre mot de passe" required>
+
+            <button type="submit">S'inscrire</button>
+        </form>
+        <div class="social-links">
+            <p>Ou inscrivez-vous avec:</p>
+            <a href="#" target="_blank">Facebook</a>
+            <a href="#" target="_blank">Gmail</a>
+            <a href="#" target="_blank">Google</a>
+          </div>
+
+
+    </div>
+</body>
+</html>

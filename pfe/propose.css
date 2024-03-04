@@ -1,0 +1,138 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  color: black;
+  padding: 1em;
+}
+
+.logo img {
+    height: 200px;
+    padding: 10px;
+}
+
+
+
+ section {
+      text-align: center;
+    }
+
+    form {
+      padding: px;
+      border-radius: 8px;
+      display: inline-block;
+      border: none;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 16px;
+      box-sizing: border-box;
+    }
+
+
+    button {
+      background-color:  #f36229;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #555;
+    }
+    input, button {
+        padding: 10px;
+        font-size: 1em;
+        border: none;
+        border-radius: 10px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    .map-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .map {
+      flex: 1;
+      height: 400px; /* Ajustez la hauteur selon vos besoins */
+      background-color: #ddd; /* Placeholder pour la carte */
+      margin-right: 20px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .instructions {
+      flex: 1;
+      padding: 20px;
+    }
+
+.ecriture{
+        text-align: center;
+        font-size: 30px;
+}
+.searchForm{
+    border: none;
+    outline: none;
+}
+
+.icons {
+  display: flex;
+  flex-direction: row;
+}
+
+.icon {
+  margin-right: 40px; 
+  flex-direction: row;
+
+}
+.icon img {
+  width: 25px; /* Ajustez la largeur selon vos besoins */
+  height: 25px; /* Ajustez la hauteur selon vos besoins */
+  margin-right: 20x;
+  justify-content: space-between; /* Ajustez cet espace selon vos besoins */
+  flex-direction: row;
+
+}
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.icons ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  font-weight: bold;
+}
+
+.icons li {
+  margin-right: 20px;
+}
+
+.icons a {
+  color:black;
+  text-decoration: none;
+}
+#map {
+  height: 400px;
+  /* Ajoutez d'autres styles si nécessaire */
+}
